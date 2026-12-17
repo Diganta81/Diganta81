@@ -1,5 +1,5 @@
 
-# Diganta Saha
+# Diganta Saha Tirtha
 
 ### Computer Science & Engineering · BUET
 
